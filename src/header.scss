@@ -1,0 +1,27 @@
+.right-menu {
+    list-style: none;
+    display: flex;
+    gap: 16px;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+
+    li {
+        a {
+            text-decoration: none;
+            color: #333;
+            padding: 8px 12px;
+            border-radius: 4px;
+            display: inline-block;
+        }
+
+        &:hover a {
+            background: rgba(0,0,0,0.04);
+        }
+
+        a.active {
+            background: #0366d6;
+            color: white;
+        }
+    }
+}
